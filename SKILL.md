@@ -1,7 +1,7 @@
 ---
 name: nrp-marketing-plan
 description: >
-  Executable run plan (noizu.run-plan/v1) that produces a positioning doc and a channel
+  Executable run plan (nrp.run-plan/v1) that produces a positioning doc and a channel
   marketing plan for a product: every channel with an owner, budget, and measurable KPI,
   plus the first three dated actions — gated by a bundled scorecard, crash-safe resumable.
   Run it with the run-planner runner; do not execute milestones ad hoc.
@@ -14,7 +14,7 @@ marketing plans ad hoc and every one forgets something": a channel without an ow
 budget nobody measured, no first actions. This plan makes the artifact set repeatable and
 evidence-backed.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume. Pilot-proven at v1.0.0; v1.1.0 added the first-actions step.
 
